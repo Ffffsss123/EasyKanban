@@ -1,0 +1,15 @@
+alter table notification_preferences
+    add column if not exists managed_project_assignment_emails boolean not null default false,
+    add column if not exists managed_project_comment_emails boolean not null default false,
+    add column if not exists managed_project_attachment_emails boolean not null default false,
+    add column if not exists managed_project_stage_change_emails boolean not null default false,
+    add column if not exists managed_project_task_update_emails boolean not null default false,
+    add column if not exists managed_project_access_emails boolean not null default false,
+    add column if not exists managed_project_settings_emails boolean not null default false,
+    add column if not exists managed_project_assignment_push boolean not null default false,
+    add column if not exists managed_project_comment_push boolean not null default false,
+    add column if not exists managed_project_attachment_push boolean not null default false,
+    add column if not exists managed_project_stage_change_push boolean not null default false,
+    add column if not exists managed_project_task_update_push boolean not null default false,
+    add column if not exists managed_project_access_push boolean not null default false,
+    add column if not exists managed_project_settings_push boolean not null default false;
